@@ -1,0 +1,231 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="sk">
+<head>
+  <title>ZENIA.SK</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <style>
+    
+    /* Odsadenie od vrchu */
+    section {
+      scroll-margin-top: 70px;
+      background-color: #0A2A1A !important;
+    }
+
+    body {
+      background-color: #0A2A1A !important;
+    }
+
+    
+    div {
+      background-color: #0A2A1A;
+      color: white;
+    }
+
+
+    h3, a {
+      font-family: 'Marcellus',;
+      color: #C5A059;  
+    }
+
+    
+    .btn-moje {
+      color: #C5A059;
+      background-color: #0A2A1A;
+      border: 1px solid #C5A059;
+      border-radius: 50px; 
+      padding: 10px 25px;
+      margin-bottom: 10px;
+      transition: all 0.3s ease;
+    }
+
+    /* hover efekt */
+    .btn-moje:hover {
+      background-color: #C5A059;
+      color: #0A2A1A;
+    }
+
+   
+    .navbar-toggler {
+      background-color: white !important;
+    }
+
+    
+    nav {
+      background-color: #0A2A1A;
+    }
+
+    /* Nastavenie obrazka */
+    .carousel-item img {
+      width: 100%;
+      max-height: 672px;
+      object-fit: cover;
+    }
+
+    
+    footer {
+      background-color: #212529;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+                <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#hore">
+        <img src="logo.jpg" alt="Logo" class="rounded-pill img-fluid" style="width:45px">
+      </a>
+
+                     <!-- Mobilné menu -->
+      <button class="navbar-toggler" 
+              type="button" 
+              data-bs-toggle="collapse" 
+              data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+                    <!-- Menu -->
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#domov" style="color:#C5A059;">Domov</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#sluzby" style="color:#C5A059;">Služby</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://www.instagram.com/zenia.massage/" target="_blank" style="color:#C5A059;">Kontakt</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+            <!-- carousel -->
+  <section id="hore">
+    <div id="demo" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+      </div>
+ 
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img class="img-fluid d-block" src="zenia.png" alt="zenia">
+          <div class="carousel-caption" style="color:#C5A059">
+            <h6>Starostlivosť, ktorú pocítite od prvého dotyku.</h6>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img class="img-fluid d-block" src="car1.jpg" alt="zenia">
+          <div class="carousel-caption" style="color:#C5A059">
+            <h6>Starostlivosť, ktorú pocítite od prvého dotyku.</h6>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img class="img-fluid d-block" src="car2.jpg" alt="zenia">
+          <div class="carousel-caption" style="color:#C5A059"> 
+            <h6>Starostlivosť, ktorú pocítite od prvého dotyku.</h6>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img class="img-fluid d-block" src="car3.jpg" alt="zenia">
+          <div class="carousel-caption" style="color:#C5A059">
+            <h6>Starostlivosť, ktorú pocítite od prvého dotyku.</h6>
+          </div>
+        </div>
+      </div>
+ 
+      <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+            <!--vnútro-->
+  <section id="domov">
+    <div class="container-fluid text-center" style="color: #C5A059;">
+      <br>
+      <p>
+        S radosťou otvárame masážny salón Zenia K&K.<br>
+        Nový priestor pokoja, dotyku a rovnováhy.<br><br>
+        ✨ Kedy si si naposledy doprial/a chvíľu len pre seba?<br>
+        📅 Dopraj si vedomý dotyk and <a href="https://www.instagram.com/zenia.massage/" target="_blank">objednaj sa k nám na masáž.</a>
+      </p>
+      <br>
+    </div>
+  </section>
+
+  <section id="sluzby">
+    <div class="container-fluid">
+      <div class="row" style="background-color: #0A2A1A;">
+        <br><br><br>
+        <div class="col-sm-6">
+          <h3><p style="margin-left: 10px; color: #C5A059;">Sme masážny salón, ktorý ponúka:<br></p></h3>
+
+                <!--colapse-->
+          <ul style="color: #C5A059; background-color: #0A2A1A; list-style-type: none; padding-left: 10px;">
+            <li>
+              <button type="button" class="btn-moje" data-bs-toggle="collapse" data-bs-target="#demo1">Klasické masáže</button>
+              <div id="demo1" class="collapse">
+                <p>Klasická masáž je univerzálna a môže byť relaxačná aj liečebná. Pomáha uvoľniť svalové napätie, zmierňuje bolesť chrbta a krku, zlepšuje prekrvenie svalov a pokožky a podporuje regeneráciu organizmu. Zároveň priaznivo pôsobí na psychiku – znižuje stres, napätie a navodzuje pocit celkovej relaxácie. Pravidelná masáž môže tiež zlepšiť pohyblivosť a celkovú kondíciu tela.</p>
+              </div>
+            </li>
+            
+            <li>
+              <button type="button" class="btn-moje" data-bs-toggle="collapse" data-bs-target="#demo2">Reflexné masáže</button>
+              <div id="demo2" class="collapse">
+                <p>Reflexná masáž je špeciálna technika, pri ktorej sa pôsobí tlakom na reflexné body na chodidlách, dlaniach alebo chrbte, ktoré sú prepojené s vnutuornými orgánmi. Týmto spôsobom podporuje ich správnu funkciu, zlepšuje krvný a lymfatický obeh, uvoľňuje napätie, stimuluje nervový systém a pomáha harmonizovať telo aj myseľ. Zároveň prispieva k zníženiu stresu, únave a celkovej regenerácii organizmu.</p>
+              </div>
+            </li>
+            
+            <li>
+              <button type="button" class="btn-moje" data-bs-toggle="collapse" data-bs-target="#demo3">Manuálnu lymfodrenáž</button>
+              <div id="demo3" class="collapse">
+                <p>Manuálna lymfodrenáž je jemná masážna technika zameraná na lymfatický systém, ktorá pomocou pomalých, rytmických a veľmi ľahkých ťahov podporuje odtok lymfy z tkanív. Pomáha odstraňovať prebytočnú tekutinu, toxíny and odpadové látky z tela, čím znižuje opuchy, zlepšuje imunitu a podporuje regeneráciu organizmu. Zároveň pôsobí upokojujúco na nervový systém a prispieva k celkovej relaxácii.</p>
+              </div>
+            </li>
+            
+            <li>
+              <button type="button" class="btn-moje" data-bs-toggle="collapse" data-bs-target="#demo4">Bankovanie</button>
+              <div id="demo4" class="collapse">
+                <p>Bankovanie je tradičná terapeutická metóda, pri ktorej sa na pokožku prikladajú sklenené alebo silikónové banky, v ktorých sa vytvára podtlak. Tento podtlak spôsobuje prekrvenie tkanív, uvoľnenie svalového napätia a podporuje odplavovanie škodlivých látok z tela. Bankovanie zároveň stimuluje krvný a lymfatický obeh, zmierňuje bolesť, podporuje regeneráciu organizmu a priaznivo pôsobí na imunitný aj nervový systém.</p>
+              </div>
+            </li>
+            
+            <li>
+              <button type="button" class="btn-moje" data-bs-toggle="collapse" data-bs-target="#demo5">Masáž lávovými kameňmi</button>
+              <div id="demo5" class="collapse">
+                <p>Masáž lávovými kameňmi je relaxačná masážna technika, pri ktorej sa používajú nahriate vulkanické kamene. Teplo z kameňov preniká hlboko do svalov, čím dochádza k ich uvoľneniu, zlepšeniu prekrvenia a celkovej regenerácii organizmu. Táto masáž výrazne pôsobí na nervový systém – znižuje stres, napätie a navodzuje hlbokú relaxáciu. Zároveň podporuje krvný obeh, detoxikáciu tela a pomáha zmierňovať bolesť svalov a kĺbov.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="col-sm-6 text-center">
+          <img src="cenik.jpg" class="img-fluid" alt="Cenník" style="max-height:500px; width: auto; margin-top: 20px;">
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+ <!--footer-->
+  <footer>
+    © ZENIA K&K 2026
+  </footer>
+
+</body>
+</html>
